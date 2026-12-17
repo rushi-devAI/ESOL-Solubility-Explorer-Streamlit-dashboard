@@ -1,0 +1,25 @@
+{
+  "explainer": "Captum ShapleyValueSampling",
+  "seed": 42,
+  "n_samples": 50,
+  "baseline": "Zero node feature vector (all 11 atom features set to 0.0)",
+  "feature_grouping": "Atom-level mask (all 11 features per atom grouped together)",
+  "ranking_criterion": "Absolute Shapley score |phi_i|",
+  "sparsity_levels": [
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "primary_sparsity": 0.2,
+  "random_repeats": 10,
+  "num_test_molecules": 113,
+  "summary_20pct": {
+    "mean_fid_plus_20": 1.4217,
+    "mean_rand_plus_20": 0.5344,
+    "mean_fid_gain_20": 0.8872,
+    "pct_beats_random_20": 91.2,
+    "mean_fid_minus_20": 0.7148,
+    "mean_rand_minus_20": 1.2095
+  }
+}
